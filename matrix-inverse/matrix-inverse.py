@@ -10,6 +10,7 @@ def matrix_inverse(A):
         return None
     I = np.eye(A.shape[0])
     try:
-        return np.linalg.solve(A, I)
+        # numpy linear algebra does not handle edge case, where A is singular matrix
+        return np.linalg.solve(A, I) 
     except np.linalg.LinAlgError:
         return None
