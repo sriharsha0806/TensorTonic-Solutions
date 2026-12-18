@@ -74,11 +74,13 @@ The addition of $\lambda I$ ensures the matrix is invertible, even when $X^T X$ 
 ## Comparing to OLS
 
 **Ordinary Least Squares:**
+
 $$
 \hat{\beta}_{OLS} = (X^T X)^{-1} X^T y
 $$
 
 **Ridge Regression:**
+
 $$
 \hat{\beta}_{Ridge} = (X^T X + \lambda I)^{-1} X^T y
 $$
